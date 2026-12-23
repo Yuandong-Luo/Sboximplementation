@@ -1,0 +1,51 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : sbox_Rectangle
+Version: L-2016.03-SP1
+Date   : Thu Nov  5 08:19:23 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x1 (input port clocked by VCLK)
+  Endpoint: f3 (output port clocked by VCLK)
+  Path Group: VCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  sbox_Rectangle     5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock VCLK (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 f
+  x1 (in)                                0.0000     0.0000 f
+  U0_inv/ZN (INV_X1)                     0.0552     0.0552 r
+  U8_nand/ZN (NAND2_X1)                  0.0550     0.1102 f
+  U12_inv/ZN (INV_X1)                    0.0349     0.1451 r
+  U32_nor/ZN (NOR2_X1)                   0.0214     0.1665 f
+  U46_nand/ZN (NAND2_X1)                 0.0266     0.1931 r
+  U47_nand/ZN (NAND2_X1)                 0.0264     0.2195 f
+  U48_inv/ZN (INV_X1)                    0.0197     0.2392 r
+  f3 (out)                               0.0019     0.2411 r
+  data arrival time                                 0.2411
+
+  clock VCLK (rise edge)                 0.2000     0.2000
+  clock network delay (ideal)            0.0000     0.2000
+  output external delay                  0.0000     0.2000
+  data required time                                0.2000
+  -----------------------------------------------------------
+  data required time                                0.2000
+  data arrival time                                -0.2411
+  -----------------------------------------------------------
+  slack (VIOLATED)                                 -0.0411
+
+
+1

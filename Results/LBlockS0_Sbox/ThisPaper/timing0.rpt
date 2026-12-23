@@ -1,0 +1,50 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : sbox_lblock_26gate_prop
+Version: L-2016.03-SP1
+Date   : Sat Oct 31 02:29:08 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: X_0 (input port clocked by VCLK)
+  Endpoint: Y_1 (output port clocked by VCLK)
+  Path Group: VCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  sbox_lblock_26gate_prop
+                     5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock VCLK (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 f
+  X_0 (in)                               0.0000     0.0000 f
+  U3/ZN (NOR2_X1)                        0.0429     0.0429 r
+  U4/ZN (INV_X1)                         0.0284     0.0713 f
+  U14/ZN (NOR2_X1)                       0.0495     0.1208 r
+  U24/ZN (NOR2_X1)                       0.0253     0.1461 f
+  U25/ZN (NOR2_X1)                       0.0264     0.1724 r
+  Y_1 (out)                              0.0019     0.1744 r
+  data arrival time                                 0.1744
+
+  clock VCLK (rise edge)                 0.2000     0.2000
+  clock network delay (ideal)            0.0000     0.2000
+  output external delay                  0.0000     0.2000
+  data required time                                0.2000
+  -----------------------------------------------------------
+  data required time                                0.2000
+  data arrival time                                -0.1744
+  -----------------------------------------------------------
+  slack (MET)                                       0.0256
+
+
+1

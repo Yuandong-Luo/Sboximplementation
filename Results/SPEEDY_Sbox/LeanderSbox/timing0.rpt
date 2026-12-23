@@ -1,0 +1,53 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : sbox_SPEEDY
+Version: L-2016.03-SP1
+Date   : Mon Nov  2 10:10:45 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x2 (input port clocked by VCLK)
+  Endpoint: f2 (output port clocked by VCLK)
+  Path Group: VCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  sbox_SPEEDY        5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock VCLK (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  x2 (in)                                0.0000     0.0000 r
+  inv_x2/ZN (INV_X1)                     0.0391     0.0391 f
+  nand_y2_p3_0/ZN (NAND2_X1)             0.0349     0.0740 r
+  inv_y2_p3_0/ZN (INV_X1)                0.0204     0.0943 f
+  nand_y2_p3/ZN (NAND2_X1)               0.0264     0.1207 r
+  inv_y2_p3/ZN (INV_X1)                  0.0204     0.1412 f
+  nor_y2_s1/ZN (NOR2_X1)                 0.0394     0.1806 r
+  inv_y2_s1/ZN (INV_X1)                  0.0220     0.2026 f
+  nor_y2_out/ZN (NOR2_X1)                0.0401     0.2427 r
+  inv_y2_out/ZN (INV_X1)                 0.0180     0.2608 f
+  f2 (out)                               0.0019     0.2627 f
+  data arrival time                                 0.2627
+
+  clock VCLK (rise edge)                 0.2000     0.2000
+  clock network delay (ideal)            0.0000     0.2000
+  output external delay                  0.0000     0.2000
+  data required time                                0.2000
+  -----------------------------------------------------------
+  data required time                                0.2000
+  data arrival time                                -0.2627
+  -----------------------------------------------------------
+  slack (VIOLATED)                                 -0.0627
+
+
+1

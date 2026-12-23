@@ -1,0 +1,60 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : sbox_LBLOCK
+Version: L-2016.03-SP1
+Date   : Sat Oct 31 02:55:22 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x3 (input port clocked by VCLK)
+  Endpoint: f2 (output port clocked by VCLK)
+  Path Group: VCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  sbox_LBLOCK        5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock VCLK (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  x3 (in)                                0.0000     0.0000 r
+  u_t0/ZN (OR2_X1)                       0.0376     0.0376 r
+  u_inv_t0/ZN (INV_X1)                   0.0228     0.0604 f
+  u_t1/ZN (OAI22_X1)                     0.0642     0.1246 r
+  u_inv_t1/ZN (INV_X1)                   0.0250     0.1496 f
+  u_t2/ZN (OAI22_X1)                     0.0693     0.2190 r
+  u_t3/ZN (NAND2_X1)                     0.0415     0.2605 f
+  u_inv_t3/ZN (INV_X1)                   0.0290     0.2895 r
+  u_t4/ZN (OAI22_X1)                     0.0375     0.3270 f
+  u_inv_t4/ZN (INV_X1)                   0.0292     0.3562 r
+  u_t5/ZN (OAI22_X1)                     0.0385     0.3946 f
+  u_t6/ZN (NOR2_X1)                      0.0591     0.4538 r
+  u_inv_t6/ZN (INV_X1)                   0.0244     0.4781 f
+  u_t7/ZN (OAI22_X1)                     0.0571     0.5352 r
+  u_t8/ZN (NAND2_X1)                     0.0380     0.5732 f
+  u_inv_t8/ZN (INV_X1)                   0.0306     0.6038 r
+  u_t9/ZN (OAI22_X1)                     0.0297     0.6335 f
+  f2 (out)                               0.0019     0.6354 f
+  data arrival time                                 0.6354
+
+  clock VCLK (rise edge)                 0.2000     0.2000
+  clock network delay (ideal)            0.0000     0.2000
+  output external delay                  0.0000     0.2000
+  data required time                                0.2000
+  -----------------------------------------------------------
+  data required time                                0.2000
+  data arrival time                                -0.6354
+  -----------------------------------------------------------
+  slack (VIOLATED)                                 -0.4354
+
+
+1

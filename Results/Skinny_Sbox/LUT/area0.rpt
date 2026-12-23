@@ -1,0 +1,30 @@
+****************************************
+Report : area
+Design : sbox_Skinny
+Version: L-2016.03-SP1
+Date   : Sun Nov  1 04:25:08 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/xiaotu/vcs_verdi_example/45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                            8
+Number of nets:                            20
+Number of cells:                           16
+Number of combinational cells:             16
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                          5
+Number of references:                       6
+
+Combinational area:                 15.694000
+Buf/Inv area:                        2.660000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    15.694000
+Total area:                 undefined
+1
+

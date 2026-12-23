@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : sbox_Rectangle
+Version: L-2016.03-SP1
+Date   : Thu Nov  5 07:49:32 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/xiaotu/vcs_verdi_example/45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                            8
+Number of nets:                            15
+Number of cells:                           11
+Number of combinational cells:             11
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                          0
+Number of references:                       4
+
+Combinational area:                 14.364000
+Buf/Inv area:                        0.000000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    14.364000
+Total area:                 undefined
+1

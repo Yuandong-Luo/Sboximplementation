@@ -1,0 +1,51 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : sbox_Skinny
+Version: L-2016.03-SP1
+Date   : Sun Nov  1 04:24:44 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: X_2 (input port clocked by VCLK)
+  Endpoint: Y_3 (output port clocked by VCLK)
+  Path Group: VCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  sbox_Skinny        5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock VCLK (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  X_2 (in)                               0.0000     0.0000 r
+  U27/ZN (INV_X1)                        0.0284     0.0284 f
+  U28/ZN (NAND2_X1)                      0.0397     0.0681 r
+  U32/ZN (INV_X1)                        0.0234     0.0915 f
+  U33/ZN (OAI221_X1)                     0.0465     0.1380 r
+  U34/ZN (OAI221_X1)                     0.0459     0.1839 f
+  Y_3 (out)                              0.0019     0.1858 f
+  data arrival time                                 0.1858
+
+  clock VCLK (rise edge)                 0.2000     0.2000
+  clock network delay (ideal)            0.0000     0.2000
+  output external delay                  0.0000     0.2000
+  data required time                                0.2000
+  -----------------------------------------------------------
+  data required time                                0.2000
+  data arrival time                                -0.1858
+  -----------------------------------------------------------
+  slack (MET)                                       0.0142
+
+
+1
+

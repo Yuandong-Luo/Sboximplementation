@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : sbox_SPEEDY
+Version: L-2016.03-SP1
+Date   : Mon Nov  2 10:10:38 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/xiaotu/vcs_verdi_example/45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                           12
+Number of nets:                           138
+Number of cells:                          132
+Number of combinational cells:            132
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                         69
+Number of references:                       3
+
+Combinational area:                 86.981999
+Buf/Inv area:                       36.708000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    86.981999
+Total area:                 undefined
+1

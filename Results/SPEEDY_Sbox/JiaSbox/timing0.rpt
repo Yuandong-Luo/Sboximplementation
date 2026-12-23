@@ -1,0 +1,50 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : sbox_SPEEDY
+Version: L-2016.03-SP1
+Date   : Mon Nov  2 08:55:39 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x1 (input port clocked by VCLK)
+  Endpoint: f5 (output port clocked by VCLK)
+  Path Group: VCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  sbox_SPEEDY        5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock VCLK (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 f
+  x1 (in)                                0.0000     0.0000 f
+  u_f5_inv1/ZN (INV_X1)                  0.0301     0.0301 r
+  u_f5_and3/ZN (AND2_X1)                 0.0390     0.0691 r
+  u_f5_and4/ZN (AND2_X1)                 0.0373     0.1064 r
+  u_f5_and5/ZN (AND2_X1)                 0.0397     0.1461 r
+  u_f5_xor15/Z (XOR2_X1)                 0.0668     0.2129 r
+  u_f5_xor17/Z (XOR2_X1)                 0.0590     0.2719 r
+  f5 (out)                               0.0019     0.2738 r
+  data arrival time                                 0.2738
+
+  clock VCLK (rise edge)                 0.2000     0.2000
+  clock network delay (ideal)            0.0000     0.2000
+  output external delay                  0.0000     0.2000
+  data required time                                0.2000
+  -----------------------------------------------------------
+  data required time                                0.2000
+  data arrival time                                -0.2738
+  -----------------------------------------------------------
+  slack (VIOLATED)                                 -0.0738
+
+
+1

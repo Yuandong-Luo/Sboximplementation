@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : area
+Design : sbox_lblock_28gate_base
+Version: L-2016.03-SP1
+Date   : Sat Oct 31 02:21:58 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/xiaotu/vcs_verdi_example/45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                            8
+Number of nets:                            32
+Number of cells:                           28
+Number of combinational cells:             28
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                          3
+Number of references:                       3
+
+Combinational area:                 21.545999
+Buf/Inv area:                        1.596000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    21.545999
+Total area:                 undefined
+1

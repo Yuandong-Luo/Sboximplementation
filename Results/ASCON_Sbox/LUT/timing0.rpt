@@ -1,0 +1,49 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : sbox_ASCON
+Version: L-2016.03-SP1
+Date   : Sat Nov  7 04:44:13 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: X_1 (input port clocked by VCLK)
+  Endpoint: Y_1 (output port clocked by VCLK)
+  Path Group: VCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  sbox_ASCON         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock VCLK (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  X_1 (in)                               0.0000     0.0000 r
+  U28/ZN (NOR2_X1)                       0.0323     0.0323 f
+  U36/ZN (OR2_X1)                        0.0649     0.0972 f
+  U41/ZN (OAI22_X1)                      0.0427     0.1399 r
+  U42/ZN (INV_X1)                        0.0225     0.1625 f
+  U31/ZN (AOI22_X1)                      0.0348     0.1973 r
+  Y_1 (out)                              0.0019     0.1992 r
+  data arrival time                                 0.1992
+
+  clock VCLK (rise edge)                 0.2000     0.2000
+  clock network delay (ideal)            0.0000     0.2000
+  output external delay                  0.0000     0.2000
+  data required time                                0.2000
+  -----------------------------------------------------------
+  data required time                                0.2000
+  data arrival time                                -0.1992
+  -----------------------------------------------------------
+  slack (MET)                                       0.0008
+
+
+1

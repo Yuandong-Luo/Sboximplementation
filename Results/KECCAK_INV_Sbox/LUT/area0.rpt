@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : area
+Design : sbox_KECCAK_INV
+Version: L-2016.03-SP1
+Date   : Mon Nov 16 00:13:44 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/xiaotu/vcs_verdi_example/45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                           10
+Number of nets:                            38
+Number of cells:                           33
+Number of combinational cells:             33
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                         10
+Number of references:                      12
+
+Combinational area:                 32.452000
+Buf/Inv area:                        6.384000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    32.452000
+Total area:                 undefined
+1

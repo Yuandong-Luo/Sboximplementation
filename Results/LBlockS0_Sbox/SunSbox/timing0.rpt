@@ -1,0 +1,49 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : sbox_lblock_28gate_base
+Version: L-2016.03-SP1
+Date   : Sat Oct 31 02:22:29 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: X_1 (input port clocked by VCLK)
+  Endpoint: Y_0 (output port clocked by VCLK)
+  Path Group: VCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  sbox_lblock_28gate_base
+                     5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock VCLK (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 f
+  X_1 (in)                               0.0000     0.0000 f
+  U6/ZN (NOR2_X1)                        0.0847     0.0847 r
+  U17/ZN (NOR2_X1)                       0.0356     0.1204 f
+  U19/ZN (NOR2_X1)                       0.0455     0.1659 r
+  U27/ZN (NAND2_X1)                      0.0226     0.1885 f
+  Y_0 (out)                              0.0019     0.1905 f
+  data arrival time                                 0.1905
+
+  clock VCLK (rise edge)                 0.2000     0.2000
+  clock network delay (ideal)            0.0000     0.2000
+  output external delay                  0.0000     0.2000
+  data required time                                0.2000
+  -----------------------------------------------------------
+  data required time                                0.2000
+  data arrival time                                -0.1905
+  -----------------------------------------------------------
+  slack (MET)                                       0.0095
+
+
+1

@@ -1,0 +1,49 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : sbox_Skinny
+Version: L-2016.03-SP1
+Date   : Sun Nov  1 04:49:58 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x2 (input port clocked by VCLK)
+  Endpoint: f2 (output port clocked by VCLK)
+  Path Group: VCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  sbox_Skinny        5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock VCLK (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 f
+  x2 (in)                                0.0000     0.0000 f
+  U3_nor/ZN (NOR2_X1)                    0.0633     0.0633 r
+  U4_inv/ZN (INV_X1)                     0.0314     0.0947 f
+  U10_nor/ZN (NOR2_X1)                   0.0379     0.1325 r
+  U23_nand/ZN (NAND2_X1)                 0.0271     0.1597 f
+  U25_nand/ZN (NAND2_X1)                 0.0241     0.1838 r
+  f2 (out)                               0.0019     0.1857 r
+  data arrival time                                 0.1857
+
+  clock VCLK (rise edge)                 0.2000     0.2000
+  clock network delay (ideal)            0.0000     0.2000
+  output external delay                  0.0000     0.2000
+  data required time                                0.2000
+  -----------------------------------------------------------
+  data required time                                0.2000
+  data arrival time                                -0.1857
+  -----------------------------------------------------------
+  slack (MET)                                       0.0143
+
+
+1

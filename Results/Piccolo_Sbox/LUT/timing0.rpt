@@ -1,0 +1,47 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : sbox_Piccolo
+Version: L-2016.03-SP1
+Date   : Sat Oct 31 09:35:22 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x2 (input port clocked by VCLK)
+  Endpoint: f3 (output port clocked by VCLK)
+  Path Group: VCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  sbox_Piccolo       5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock VCLK (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 f
+  x2 (in)                                0.0000     0.0000 f
+  U23/ZN (NOR2_X1)                       0.0444     0.0444 r
+  U24/Z (XOR2_X1)                        0.0653     0.1097 r
+  U26/ZN (OAI22_X1)                      0.0313     0.1410 f
+  f3 (out)                               0.0019     0.1430 f
+  data arrival time                                 0.1430
+
+  clock VCLK (rise edge)                 0.2000     0.2000
+  clock network delay (ideal)            0.0000     0.2000
+  output external delay                  0.0000     0.2000
+  data required time                                0.2000
+  -----------------------------------------------------------
+  data required time                                0.2000
+  data arrival time                                -0.1430
+  -----------------------------------------------------------
+  slack (MET)                                       0.0570
+
+
+1

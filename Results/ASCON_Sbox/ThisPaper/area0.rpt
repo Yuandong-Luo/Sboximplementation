@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : sbox_ASCON
+Version: L-2016.03-SP1
+Date   : Sat Nov  7 04:25:29 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/xiaotu/vcs_verdi_example/45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                           10
+Number of nets:                            56
+Number of cells:                           51
+Number of combinational cells:             51
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                          7
+Number of references:                       3
+
+Combinational area:                 38.835999
+Buf/Inv area:                        3.724000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    38.835999
+Total area:                 undefined
+1
